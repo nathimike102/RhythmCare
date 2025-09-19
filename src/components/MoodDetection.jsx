@@ -1,5 +1,5 @@
-import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card.jsx";
+import { Button } from "@/components/ui/button.jsx";
 import { Heart, Camera, Mic, Smartphone } from "lucide-react";
 import moodImage from "@/assets/mood-visualization.jpg";
 

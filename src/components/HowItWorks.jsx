@@ -1,5 +1,5 @@
-import { Card } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
+import { Card } from "@/components/ui/card.jsx";
+import { Badge } from "@/components/ui/badge.jsx";
 import { ArrowRight, Smartphone, Brain, Music, TrendingUp } from "lucide-react";
 
 const HowItWorks = () => {

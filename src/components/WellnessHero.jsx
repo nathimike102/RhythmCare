@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { Button } from "@/components/ui/button.jsx";
 import { Heart, Music, Brain } from "lucide-react";
 import heroImage from "@/assets/hero-wellness.jpg";
 

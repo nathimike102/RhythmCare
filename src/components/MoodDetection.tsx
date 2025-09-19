@@ -32,7 +32,7 @@ const MoodDetection = () => {
   ];
 
   return (
-    <section className="py-24 px-6 bg-gradient-subtle">
+    <section id="mood-detection" className="py-24 px-6 bg-gradient-subtle">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
@@ -89,7 +89,15 @@ const MoodDetection = () => {
             ))}
             
             <div className="pt-6">
-              <Button variant="hero" size="lg" className="w-full">
+              <Button 
+                variant="hero" 
+                size="lg" 
+                className="w-full"
+                onClick={() => {
+                  const wearableSection = document.getElementById('wearable-integration');
+                  wearableSection?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >
                 Experience Intelligent Detection
               </Button>
             </div>

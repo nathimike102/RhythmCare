@@ -51,10 +51,26 @@ const WellnessHero = () => {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-          <Button variant="glass" size="lg" className="text-lg px-8 py-4">
+          <Button 
+            variant="glass" 
+            size="lg" 
+            className="text-lg px-8 py-4"
+            onClick={() => {
+              const moodSection = document.getElementById('mood-detection');
+              moodSection?.scrollIntoView({ behavior: 'smooth' });
+            }}
+          >
             Start Your Wellness Journey
           </Button>
-          <Button variant="ghost" size="lg" className="text-lg px-8 py-4 text-white border-white/30 hover:bg-white/10">
+          <Button 
+            variant="ghost" 
+            size="lg" 
+            className="text-lg px-8 py-4 text-white border-white/30 hover:bg-white/10"
+            onClick={() => {
+              const howItWorksSection = document.getElementById('how-it-works');
+              howItWorksSection?.scrollIntoView({ behavior: 'smooth' });
+            }}
+          >
             See How It Works
           </Button>
         </div>

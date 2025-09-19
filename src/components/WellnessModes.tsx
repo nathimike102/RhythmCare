@@ -113,6 +113,9 @@ const WellnessModes = () => {
                 <Button 
                   variant={mode.id === "focus" ? "focus" : mode.id === "sleep" ? "calm" : "energy"} 
                   className="w-full"
+                  onClick={() => {
+                    alert(`${mode.title} would start here - requires backend integration via Supabase`);
+                  }}
                 >
                   Try {mode.title}
                 </Button>
@@ -131,7 +134,14 @@ const WellnessModes = () => {
               Join thousands of users who have discovered the power of personalized 
               music for mental wellness. Start your free trial today.
             </p>
-            <Button variant="hero" size="lg" className="px-8">
+            <Button 
+              variant="hero" 
+              size="lg" 
+              className="px-8"
+              onClick={() => {
+                alert('Free trial signup would open here - requires backend integration via Supabase');
+              }}
+            >
               Start Free Trial
             </Button>
           </Card>

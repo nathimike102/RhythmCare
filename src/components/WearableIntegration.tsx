@@ -36,7 +36,7 @@ const WearableIntegration = () => {
   ];
 
   return (
-    <section className="py-24 px-6 bg-background">
+    <section id="wearable-integration" className="py-24 px-6 bg-background">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
@@ -100,7 +100,14 @@ const WearableIntegration = () => {
               </div>
             </Card>
 
-            <Button variant="hero" size="lg" className="w-full">
+            <Button 
+              variant="hero" 
+              size="lg" 
+              className="w-full"
+              onClick={() => {
+                alert('Device connection would open here - requires backend integration via Supabase');
+              }}
+            >
               Connect Your Device
             </Button>
           </div>
